@@ -70,9 +70,10 @@ lake env lean Erdos1011Ge47.lean
 ```
 
 The audit reports only `propext`, `Classical.choice` and `Quot.sound`.
-Palomar’s preflight and official mechanical verification passed for commit
-`6cb08e8`. A public registry entry is pending.
-[Verified snapshot](https://github.com/prabhavag/erdos-1011-five-colour/tree/6cb08e892d89f24cc06ef20e1d5664482f6b8277) ·
+Palomar’s preflight and registry verification passed for commit `6cb08e8`
+in the original proof repository. Formal Maths preserves that commit and its
+full source history.
+[Verified snapshot](https://github.com/prabhavag/formal-maths/tree/6cb08e892d89f24cc06ef20e1d5664482f6b8277) ·
 [Preflight](https://github.com/prabhavag/erdos-1011-five-colour/actions/runs/46086622888) ·
 [Official verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46088384044)
 

@@ -28,8 +28,9 @@ sources:
     location: Proof/From47.lean
     relationship: adapts
     note: >-
-      This repository ports its earlier Lean 4.33.1 proof of the same theorem
-      to a newer Lean release and provides a Mathlib-only statement for Comparator.
+      The extension was first developed in erdos-1011-five-colour. Formal Maths
+      carries its complete Git history, its Lean 4.37 port and the Mathlib-only
+      statement used by Comparator.
     license: Apache-2.0
   - title: "Some unsolved problems in graph theory and combinatorial analysis"
     authors: [Paul Erdős]

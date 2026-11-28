@@ -1,6 +1,6 @@
-# Mathematical proofs in Lean
+# Formal Maths
 
-A collection of proofs and partial results. Each entry states the mathematical question, explains the argument, credits earlier work, and shows how to check the proof in Lean.
+A collection of mathematical proofs and partial results in Lean. Each entry states the mathematical question, explains the argument, credits earlier work, and shows how to check the proof in Lean.
 
 ## Results
 
