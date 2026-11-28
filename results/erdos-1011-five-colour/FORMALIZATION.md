@@ -19,14 +19,15 @@ Natural-number division supplies the floor. [Threshold definition](../../lean/Er
 
 ## Build and audit
 
-Install elan, then run the following commands from the repository root. The
-toolchain selects Lean 4.37.0-rc1 and the manifest pins Mathlib.
-[Install elan](https://github.com/leanprover/elan#installation) · [Toolchain](../../lean-toolchain) · [Lake manifest](../../lake-manifest.json)
+Install elan, then enter the result’s Lake package from the repository root.
+Its toolchain selects Lean 4.37.0-rc1 and its manifest pins Mathlib.
+[Install elan](https://github.com/leanprover/elan#installation) · [Toolchain](../../lean/Erdos1011FiveColour/lean-toolchain) · [Lake manifest](../../lean/Erdos1011FiveColour/lake-manifest.json)
 
 ```sh
+cd lean/Erdos1011FiveColour
 lake exe cache get
 lake --wfail build Solution
-lake env lean lean/Erdos1011FiveColour/Erdos1011Ge47.lean
+lake env lean Erdos1011Ge47.lean
 ```
 
 The last command checks the theorem’s transitive axioms and prints
@@ -45,7 +46,7 @@ The Challenge gives the statement using only Mathlib and leaves its proof as
 a placeholder. The Solution proves the same statement by applying
 `exact_ge47`. Comparator checks the type and permitted axioms of the selected
 Solution declaration, `Erdos1011.Five.sharp_triangle_threshold`.
-[Challenge](../../lean/Erdos1011FiveColour/Challenge.lean) · [Solution](../../lean/Erdos1011FiveColour/Solution.lean) · [Comparator configuration](../../comparator.json)
+[Challenge](../../lean/Erdos1011FiveColour/Challenge.lean) · [Solution](../../lean/Erdos1011FiveColour/Solution.lean) · [Comparator configuration](../../lean/Erdos1011FiveColour/comparator.json) · [Formalization metadata](../../lean/Erdos1011FiveColour/formalization.yaml)
 
 Palomar’s mechanical preflight and registry verification passed on commit
 `6cb08e8` in the original proof repository. Formal Maths retains that source

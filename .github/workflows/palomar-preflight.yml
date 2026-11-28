@@ -3,12 +3,22 @@ name: Palomar mechanical preflight
 on:
   workflow_dispatch:
     inputs:
+      project_path:
+        description: 'Directory containing the Lean project and comparator.json.'
+        required: true
+        default: lean/Erdos1011FiveColour
+        type: string
       authorization_relationship:
         description: 'Enter “I am a responsible author or maintainer” or “I have approval from a responsible author or maintainer”.'
         required: true
         type: string
   workflow_call:
     inputs:
+      project_path:
+        description: 'Directory containing the Lean project and comparator.json.'
+        required: true
+        default: lean/Erdos1011FiveColour
+        type: string
       authorization_relationship:
         description: 'The caller’s relationship to the substantive formalization, using a Palomar authorization label.'
         required: true
@@ -28,4 +38,6 @@ jobs:
       mode: full
       execution_profile: palomar-standard-v1
       options: >-
-        ${{ format('{{"comparator_config_path":"comparator.json","authorization_relationship":{0}}}', toJSON(inputs.authorization_relationship)) }}
+        ${{ format('{{"project_path":{0},"comparator_config_path":{1},"authorization_relationship":{2}}}',
+            toJSON(inputs.project_path), toJSON(format('{0}/comparator.json', inputs.project_path)),
+            toJSON(inputs.authorization_relationship)) }}

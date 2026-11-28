@@ -24,4 +24,4 @@ remaining edges. [Mathematical proof](PROOF.md) · [Lean formalization and build
 Prabhav Agrawal directed the project and maintains the extension. OpenAI Codex
 developed the Lean proof and finite certificates, building on Kitamura’s
 extremal reduction and support bounds. The graph construction and threshold
-definition use work from Formal Conjectures. [Source attributions](../../NOTICE) · [Full catalog](../../CONTENTS.md)
+definition use work from Formal Conjectures. [Source attributions](../../lean/Erdos1011FiveColour/NOTICE) · [Full catalog](../../CONTENTS.md)

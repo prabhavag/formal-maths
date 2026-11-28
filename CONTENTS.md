@@ -14,4 +14,4 @@ Given the number of vertices and a lower bound on the chromatic number, determin
 
 ## Adding to the catalog
 
-A problem gets one page in `problems/`, even if several results address it. Give each result a directory in `results/` for its statement and scope, written proof, and verification notes. Place its Lean modules in a named directory under `lean/`. Link the result from its problem page and from the catalog so readers can find every solution to the same question.
+A problem gets one page in `problems/`, even if several results address it. Give each result a directory in `results/` for its statement and scope, written proof, and verification notes. Keep its Lean sources, toolchain, Lake files, and verification metadata together in a project directory under `lean/`. Link the result from its problem page and from the catalog so readers can find every solution to the same question.
