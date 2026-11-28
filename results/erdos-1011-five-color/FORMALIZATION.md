@@ -1,4 +1,4 @@
-# Checking the five-colour threshold in Lean
+# Checking the five-color threshold in Lean
 
 The theorem `Erdos1011.Five.exact_ge47` gives the least edge count forcing a
 triangle for every $n\ge 47$. You can use it after importing
@@ -15,16 +15,16 @@ example {n : ℕ} (hn : 47 ≤ n) :
 `thresholds 5 n` contains the edge counts $m$ such that every graph on
 `Fin n` with at least $m$ edges and chromatic number at least five contains
 a triangle. `IsLeast` expresses both the guarantee and its sharpness.
-Natural-number division supplies the floor. [Threshold definition](../../lean/Erdos1011FiveColour/Proof/Thresholds.lean) · [Proof of the theorem](../../lean/Erdos1011FiveColour/Proof/From47.lean#L143)
+Natural-number division supplies the floor. [Threshold definition](../../lean/erdos-1011-five-color/Proof/Thresholds.lean) · [Proof of the theorem](../../lean/erdos-1011-five-color/Proof/From47.lean#L143)
 
 ## Build and audit
 
 Install elan, then enter the result’s Lake package from the repository root.
 Its toolchain selects Lean 4.37.0-rc1 and its manifest pins Mathlib.
-[Install elan](https://github.com/leanprover/elan#installation) · [Toolchain](../../lean/Erdos1011FiveColour/lean-toolchain) · [Lake manifest](../../lean/Erdos1011FiveColour/lake-manifest.json)
+[Install elan](https://github.com/leanprover/elan#installation) · [Toolchain](../../lean/erdos-1011-five-color/lean-toolchain) · [Lake manifest](../../lean/erdos-1011-five-color/lake-manifest.json)
 
 ```sh
-cd lean/Erdos1011FiveColour
+cd lean/erdos-1011-five-color
 lake exe cache get
 lake --wfail build Solution
 lake env lean Erdos1011Ge47.lean
@@ -38,7 +38,7 @@ R5_KERNEL_PASS Erdos1011.Five.exact_ge47: standard=3, extra=0, sorryAx=0
 
 The three axioms are `propext`, `Classical.choice`, and `Quot.sound`. The
 audit fails if any further axiom occurs, including a proof placeholder.
-[Audit invocation](../../lean/Erdos1011FiveColour/Erdos1011Ge47.lean) · [Audit implementation](../../lean/Erdos1011FiveColour/Vendor/R5Kernel/Audit.lean)
+[Audit invocation](../../lean/erdos-1011-five-color/Erdos1011Ge47.lean) · [Audit implementation](../../lean/erdos-1011-five-color/Vendor/R5Kernel/Audit.lean)
 
 ## Comparator and verification history
 
@@ -46,7 +46,7 @@ The Challenge gives the statement using only Mathlib and leaves its proof as
 a placeholder. The Solution proves the same statement by applying
 `exact_ge47`. Comparator checks the type and permitted axioms of the selected
 Solution declaration, `Erdos1011.Five.sharp_triangle_threshold`.
-[Challenge](../../lean/Erdos1011FiveColour/Challenge.lean) · [Solution](../../lean/Erdos1011FiveColour/Solution.lean) · [Comparator configuration](../../lean/Erdos1011FiveColour/comparator.json) · [Formalization metadata](../../lean/Erdos1011FiveColour/formalization.yaml)
+[Challenge](../../lean/erdos-1011-five-color/Challenge.lean) · [Solution](../../lean/erdos-1011-five-color/Solution.lean) · [Comparator configuration](../../lean/erdos-1011-five-color/comparator.json) · [Formalization metadata](../../lean/erdos-1011-five-color/formalization.yaml)
 
 Palomar’s mechanical preflight and registry verification passed on commit
 `6cb08e8` in the original proof repository. Formal Maths retains that source
@@ -55,4 +55,4 @@ history. Its own preflight at commit `4b2965c` has a separate run.
 
 The result page credits the contributors. Kitamura also records the AI
 assistance used for his upstream formalization.
-[Result and credits](README.md) · [Upstream disclosure](https://github.com/KitaKen1/erdos-1011-lean/blob/c1a089df40579aa3cb1dc3f22c588834691d7176/README.md#ai-usage-disclosure) · [Mathematical proof](PROOF.md) · [Problem background](../../problems/erdos-1011/) · [Full catalog](../../CONTENTS.md)
+[Result and credits](README.md) · [Upstream disclosure](https://github.com/KitaKen1/erdos-1011-lean/blob/c1a089df40579aa3cb1dc3f22c588834691d7176/README.md#ai-usage-disclosure) · [Mathematical proof](PROOF.md) · [Problem background](../../problems/erdos-1011-five-color/) · [Full catalog](../../CONTENTS.md)

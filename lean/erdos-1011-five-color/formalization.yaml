@@ -1,7 +1,7 @@
 version: "v0.4"
 
 project:
-  name: "The five-colour triangle-forcing threshold from 47 vertices"
+  name: "The five-color triangle-forcing threshold from 47 vertices"
   description: >-
     For every n ≥ 47, the least edge count that forces a triangle in an n-vertex
     simple graph with chromatic number at least five is floor((n−6)²/4) + 6.
@@ -61,7 +61,7 @@ related_formalizations:
 
 status:
   scope: >-
-    The theorem covers the five-colour case for every order n ≥ 47. The extension
+    The theorem covers the five-color case for every order n ≥ 47. The extension
     covers 47 through 79. Other chromatic bounds and smaller orders lie outside
     the compared result.
   sorry_count: 0
@@ -79,7 +79,7 @@ automation:
         ran the Lean kernel and axiom checks.
       prompting_notes: >-
         Prabhav Agrawal directed the Codex investigation and requested a Lean
-        proof of the finite range below Kitamura’s five-colour result. He
+        proof of the finite range below Kitamura’s five-color result. He
         accepted responsibility for maintaining the extension.
   spend_usd: "Not tracked."
   notes: >-
@@ -104,7 +104,7 @@ review:
 alignment:
   namespace: Erdos1011.Five
   statements:
-    - source: "Five-colour threshold from order 47, Proof/From47.lean"
+    - source: "Five-color threshold from order 47, Proof/From47.lean"
       lean: Erdos1011.Five.sharp_triangle_threshold
       module: Solution
       status: proved

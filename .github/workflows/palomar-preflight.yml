@@ -6,7 +6,7 @@ on:
       project_path:
         description: 'Directory containing the Lean project and comparator.json.'
         required: true
-        default: lean/Erdos1011FiveColour
+        default: lean/erdos-1011-five-color
         type: string
       authorization_relationship:
         description: 'Enter “I am a responsible author or maintainer” or “I have approval from a responsible author or maintainer”.'
@@ -17,7 +17,7 @@ on:
       project_path:
         description: 'Directory containing the Lean project and comparator.json.'
         required: true
-        default: lean/Erdos1011FiveColour
+        default: lean/erdos-1011-five-color
         type: string
       authorization_relationship:
         description: 'The caller’s relationship to the substantive formalization, using a Palomar authorization label.'

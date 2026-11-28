@@ -1,4 +1,4 @@
-name = "erdos1011_five_colour"
+name = "erdos-1011-five-color"
 version = "0.1.0"
 defaultTargets = ["Solution"]
 

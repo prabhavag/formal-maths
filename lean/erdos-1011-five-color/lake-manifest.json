@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "erdos1011_five_colour",
+  "name": "«erdos-1011-five-color»",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }
