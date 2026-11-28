@@ -9,19 +9,20 @@ rev = "e62b985f6c61653ebb17cb81d85565022fb1103d"
 
 [[lean_lib]]
 name = "Erdos1011Ge47"
+srcDir = "lean/Erdos1011FiveColour"
 
 [[lean_lib]]
 name = "Erdos1011R5KernelLean4Web"
-srcDir = "results/erdos-1011-five-colour/lean/Vendor"
+srcDir = "lean/Erdos1011FiveColour/Vendor"
 
 [[lean_lib]]
 name = "FormalConjecturesForMathlib"
-srcDir = "results/erdos-1011-five-colour/lean/Vendor"
+srcDir = "lean/Erdos1011FiveColour/Vendor"
 roots = ["FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Mycielski"]
 
 [[lean_lib]]
 name = "ProofModules"
-srcDir = "results/erdos-1011-five-colour/lean/Proof"
+srcDir = "lean/Erdos1011FiveColour/Proof"
 roots = [
   "BinomialCertificate",
   "BinomialPacking",
@@ -70,11 +71,13 @@ roots = [
 
 [[lean_lib]]
 name = "R5Kernel"
-srcDir = "results/erdos-1011-five-colour/lean/Vendor"
+srcDir = "lean/Erdos1011FiveColour/Vendor"
 globs = ["R5Kernel.+"]
 
 [[lean_lib]]
 name = "Challenge"
+srcDir = "lean/Erdos1011FiveColour"
 
 [[lean_lib]]
 name = "Solution"
+srcDir = "lean/Erdos1011FiveColour"
