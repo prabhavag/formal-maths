@@ -48,9 +48,11 @@ a placeholder. The Solution proves the same statement by applying
 Solution declaration, `Erdos1011.Five.sharp_triangle_threshold`.
 [Challenge](../../lean/erdos-1011-five-color/Challenge.lean) · [Solution](../../lean/erdos-1011-five-color/Solution.lean) · [Comparator configuration](../../lean/erdos-1011-five-color/comparator.json) · [Formalization metadata](../../lean/erdos-1011-five-color/formalization.yaml)
 
-Palomar’s mechanical preflight and registry verification passed on commit
-`6cb08e8` in the original proof repository. Formal Maths retains that source
-history. Its own preflight at commit `4b2965c` has a separate run.
+Palomar registered `Erdos1011.Five.sharp_triangle_threshold` at commit
+`6cb08e8` of the original proof repository. Formal Maths preserves that
+commit. The standalone package at `7a8a1eb` also passed mechanical preflight.
+[Public registry entry, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000008) · [Standalone package preflight](https://github.com/prabhavag/formal-maths/actions/runs/46092531031)
+
 [Original Lean 4.33.1 proof](https://github.com/prabhavag/erdos-1011-five-colour/tree/2dfbb57f2387bd73f4f0798330b1c67131d57828) · [Verified Lean 4.37 snapshot](https://github.com/prabhavag/formal-maths/tree/6cb08e892d89f24cc06ef20e1d5664482f6b8277) · [Original preflight](https://github.com/prabhavag/erdos-1011-five-colour/actions/runs/46086622888) · [Original registry verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46088384044) · [Formal Maths preflight](https://github.com/prabhavag/formal-maths/actions/runs/46090910300)
 
 The result page credits the contributors. Kitamura also records the AI
